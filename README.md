@@ -6,12 +6,16 @@ How can I ensure that my code, program, or software is functional and secure?
   and analysis to ensure all functional and security requirements are met, implementing best
   practices for data encapsulation and security princibles, and using a TDD-appraoch when 
   possible to ensure all deliverables meet and pass their associated tests. 
+
+  
 How do I interpret users need and incorporate them into a program?
 
 
   Intepreting user needs begins during requirenments eliciation. During this stage, if a clear
   and unamabigous discription of user needs and expecations can be defined, the remaining 
   development proccesses can build on the documented requirenments to ensure user needs are
+
+  
 How do I approach software design?
 
 
